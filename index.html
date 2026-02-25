@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supriya Gupta | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-blue: #00d2ff;
+            --bg-dark: #0a0b1e;
+            --card-bg: rgba(255, 255, 255, 0.05);
+            --text-light: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+        body {
+            background: linear-gradient(135deg, #0a0b1e 0%, #161a3d 100%);
+            color: var(--text-light);
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        /* --- Navbar --- */
+        nav {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 20px 8%; background: rgba(10, 11, 30, 0.9);
+            position: fixed; width: 100%; top: 0; z-index: 1000; backdrop-filter: blur(10px);
+        }
+        .logo { font-size: 1.8rem; font-weight: 800; color: var(--primary-blue); letter-spacing: 1px; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 30px; }
+        nav ul li a { text-decoration: none; color: #ccc; font-weight: 500; transition: 0.3s; }
+        nav ul li a:hover { color: var(--primary-blue); }
+
+        /* --- Hero Section --- */
+        .hero {
+            height: 100vh; display: flex; flex-direction: column;
+            justify-content: center; align-items: center; text-align: center;
+        }
+        .profile-img {
+            width: 180px; height: 180px; border-radius: 50%;
+            border: 3px dashed var(--primary-blue); padding: 10px; margin-bottom: 20px;
+        }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 10px; }
+        .hero h1 span { color: var(--primary-blue); }
+        .hero p { font-size: 1.2rem; color: #aaa; margin-bottom: 30px; }
+        .btn {
+            background: var(--primary-blue); color: #000; padding: 12px 30px;
+            border-radius: 8px; text-decoration: none; font-weight: 700; transition: 0.3s;
+        }
+        .btn:hover { transform: scale(1.05); box-shadow: 0 0 20px rgba(0, 210, 255, 0.4); }
+
+        /* --- Generic Section Styling --- */
+        section { padding: 100px 10%; text-align: center; }
+        h2 { font-size: 2.5rem; margin-bottom: 40px; }
+
+        /* --- Projects Grid --- */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card {
+            background: var(--card-bg); border: 1px solid rgba(0, 210, 255, 0.2);
+            padding: 30px; border-radius: 20px; transition: 0.4s; text-align: left;
+        }
+        .card:hover { border-color: var(--primary-blue); transform: translateY(-10px); }
+        .card img { width: 100%; border-radius: 10px; margin-bottom: 20px; }
+        .card h3 { color: var(--primary-blue); margin-bottom: 10px; }
+        .view-btn {
+            display: inline-block; margin-top: 20px; padding: 8px 25px;
+            border: 1px solid var(--primary-blue); color: var(--primary-blue);
+            text-decoration: none; border-radius: 5px;
+        }
+
+        /* --- Contact Form (Character Counter) --- */
+        form { max-width: 500px; margin: 0 auto; background: var(--card-bg); padding: 30px; border-radius: 20px; }
+        input, textarea {
+            width: 100%; padding: 15px; margin-bottom: 10px;
+            background: rgba(255,255,255,0.05); border: 1px solid #333;
+            border-radius: 8px; color: #fff; outline: none;
+        }
+        .counter-box { text-align: right; font-size: 0.8rem; color: #888; margin-bottom: 20px; }
+        #char-count { color: var(--primary-blue); font-weight: bold; }
+
+        footer { padding: 40px; text-align: center; color: #555; border-top: 1px solid #222; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">SUPRIYA.</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <img src="image/profile.jpeg" alt="profile" width="100px" height="100px">
+        <h1>Hi, I'm <span>Supriya Gupta</span></h1>
+        <p>Web Developer | Problem Solver | Designer</p>
+        <a href="#" class="btn">My Resume</a>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p style="max-width: 700px; margin: 0 auto; color: #ccc;">
+            I am a passionate developer with a strong interest in building modern, 
+            interactive web applications. I love creating clean code and beautiful user interfaces.
+        </p>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400" alt="C++">
+                <h3>OOPS USING C++</h3>
+                <p>Event Management System built with efficiency and clean code.</p>
+                <a href="#" class="view-btn">View Code</a>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400" alt="C">
+                <h3>C PROGRAMMING</h3>
+                <p>Medical Equipment System with real-time analytics UI.</p>
+                <a href="#" class="view-btn">View Code</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Get In Touch</h2>
+        <form>
+            <input type="text" placeholder="Full Name" required>
+            <textarea id="msg" rows="5" maxlength="200" placeholder="Your Message..." required></textarea>
+            <div class="counter-box">
+                <span id="char-count">0</span>/200 characters
+            </div>
+            <button type="submit" class="btn" style="width: 100%; border: none; cursor: pointer;">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Supriya Gupta | All Rights Reserved</p>
+    </footer>
+
+    <script>
+        // Character Counter Logic
+        const textarea = document.getElementById('msg');
+        const charCount = document.getElementById('char-count');
+
+        textarea.addEventListener('input', () => {
+            const length = textarea.value.length;
+            charCount.textContent = length;
+            
+            // Color change when close to limit
+            if(length >= 180) {
+                charCount.style.color = "red";
+            } else {
+                charCount.style.color = "#00d2ff";
+            }
+        });
+    </script>
+</body>
+</html>
